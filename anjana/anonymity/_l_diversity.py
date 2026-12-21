@@ -279,7 +279,7 @@ def recursive_c_l_diversity(
                             for ec in data_ec_c.equiv_class.values
                         ]
                     )
-                    anonim_data = data_kanon.drop(ec_elim).reset_index()
+                    anonim_data = data_kanon.drop(ec_elim).reset_index(drop=True)
                     c_supp, l_supp = pycanon.anonymity.recursive_c_l_diversity(
                         anonim_data, quasi_ident, [sens_att]
                     )
@@ -377,7 +377,7 @@ def _l_diversity_inner(
                         for ec in data_ec_l.equiv_class.values
                     ]
                 )
-                anonim_data = data_kanon.drop(ec_elim).reset_index()
+                anonim_data = data_kanon.drop(ec_elim).reset_index(drop=True)
                 l_supp = pycanon.anonymity.l_diversity(
                     anonim_data, quasi_ident, [sens_att]
                 )

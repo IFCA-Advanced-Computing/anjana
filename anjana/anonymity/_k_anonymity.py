@@ -183,7 +183,7 @@ def alpha_k_anonymity(
                         for ec in data_ec_alpha.equiv_class.values
                     ]
                 )
-                anonim_data = data_kanon.drop(ec_elim).reset_index()
+                anonim_data = data_kanon.drop(ec_elim).reset_index(drop=True)
                 alpha_supp, _ = pycanon.anonymity.alpha_k_anonymity(
                     anonim_data, quasi_ident, [sens_att]
                 )
@@ -276,7 +276,7 @@ def k_anonymity_inner(
                             for ec in data_ec_k.equiv_class.values
                         ]
                     )
-                    anonim_data = data.drop(ec_elim).reset_index()
+                    anonim_data = data.drop(ec_elim).reset_index(drop=True)
                     supp_records = n - len(anonim_data)
                     k_supp = pycanon.anonymity.k_anonymity(anonim_data, quasi_ident)
                     if k_supp >= k:
