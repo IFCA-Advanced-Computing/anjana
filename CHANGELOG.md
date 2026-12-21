@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.5](https://github.com/IFCA-Advanced-Computing/anjana/compare/v1.2.4...v1.2.5) (2026-12-21)
+
+
+### Bug Fixes
+
+* fix index preservation ([d08f695](https://github.com/IFCA-Advanced-Computing/anjana/commit/d08f69525e87bcd3bfd149eff3e42d3eff28e79c))
+
 ## [1.2.4](https://github.com/IFCA-Advanced-Computing/anjana/compare/v1.2.3...v1.2.4) (2026-11-15)
 
 
